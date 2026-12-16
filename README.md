@@ -14,7 +14,7 @@ It is long, and more than half of it is an index. The chapter "Read this first" 
 - [The Ummah on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3831245575)
 - [Trailer, 2 minutes](https://youtu.be/kSXkyIHY28E)
 
-This is a fan work. It is not made or endorsed by Paradox Interactive. The paper describes version 0.4 of the
-mod, which was not released yet when I wrote it.
+This is a fan work. It is not made or endorsed by Paradox Interactive. The paper describes version 0.4.2 of the
+mod.
 
 lattebun
